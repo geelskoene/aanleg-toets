@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://geelskoene.github.io/aanleg-toets/sitemap.xml
